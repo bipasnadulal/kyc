@@ -1,0 +1,239 @@
+
+.location-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.location-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.location-card:hover {
+  border-color: var(--accent-border);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+.location-card-content {
+  padding: 24px;
+}
+
+.location-card h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.location-card-count {
+  display: block;
+  margin-top: 20px;
+  font-size: 32px;
+  line-height: 1;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.location-card-link {
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.location-card:hover .location-card-link {
+  color: var(--text-h);
+}
+
+
+
+.page-subtitle {
+  margin-top: 6px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+
+
+.location-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 24px 0 16px;
+  gap: 12px;
+}
+
+.location-search {
+  width: 320px;
+  max-width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.location-search:focus {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 3px var(--accent-bg);
+}
+
+
+
+.location-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.location-table th,
+.location-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.location-table th {
+  color: var(--text-h);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.location-table td {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.location-table tbody tr:hover td {
+  background: var(--social-bg);
+}
+
+.location-table th:last-child,
+.location-table td:last-child {
+  text-align: right;
+}
+
+.location-results {
+  margin-top: 12px;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.empty-text {
+  padding: 24px 0;
+  color: var(--text);
+  font-size: 14px;
+}
+
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--text);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--text-h);
+}
+
+
+.location-form {
+  max-width: 560px;
+  margin-top: 24px;
+  padding: 24px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--text-h);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 3px var(--accent-bg);
+}
+
+.form-group input:disabled,
+.form-group select:disabled {
+  background: var(--social-bg);
+  color: var(--text);
+  cursor: not-allowed;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 24px;
+}
+
+.page-subtitle {
+  margin-top: 10px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+@media (max-width: 800px) {
+  .location-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .location-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .location-search {
+    width: 100%;
+  }
+}
+
+

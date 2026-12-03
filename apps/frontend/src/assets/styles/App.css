@@ -1,0 +1,71 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-header {
+  width: 100%;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.navbar {
+  max-width: 1400px;
+  height: 70px;
+  margin: 0 auto;
+  padding: 0 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.app-logo {
+  text-decoration: none;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-h);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: var(--text-h);
+}
+
+.auth-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: 12px;
+}
+
+.login-button {
+  text-decoration: none;
+  padding: 9px 18px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--text-h);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-button:hover {
+  opacity: 0.9;
+}
+
+.profile-link {
+  font-weight: 600;
+}
